@@ -1,0 +1,151 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  background: linear-gradient(120deg, #6366f1, #8b5cf6);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s;
+}
+
+.container {
+  width: 400px;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+#themeToggle {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  padding: 10px;
+  border-radius: 10px;
+  background: white;
+  cursor: pointer;
+}
+
+h1 {
+  font-size: 24px;
+}
+
+.subtitle {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.input-section {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+input {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+input[type="text"] {
+  flex: 1;
+}
+
+button {
+  border: none;
+  background: #6366f1;
+  color: white;
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.filters {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 15px;
+}
+
+.filters button {
+  flex: 1;
+  background: #f1f5f9;
+  color: #333;
+}
+
+.filters button:hover {
+  background: #6366f1;
+  color: white;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 12px;
+  background: #f9fafb;
+}
+
+li.dragging {
+  opacity: 0.5;
+}
+
+.task-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.task-text {
+  cursor: pointer;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: #9ca3af;
+}
+
+.due-date {
+  font-size: 11px;
+  color: #888;
+}
+
+.delete-btn {
+  background: transparent;
+  color: #ef4444;
+}
+
+.footer {
+  text-align: center;
+  font-size: 13px;
+  color: #777;
+  margin-top: 10px;
+}
+
+/* Dark mode */
+body.dark {
+  background: #0f172a;
+}
+
+body.dark .container {
+  background: #1e293b;
+  color: white;
+}
+
+body.dark li {
+  background: #334155;
+}
+
+body.dark input {
+  background: #334155;
+  color: white;
+  border: none;
+}

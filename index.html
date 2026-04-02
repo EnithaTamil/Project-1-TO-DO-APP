@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Premium To-Do App</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <button id="themeToggle">🌙</button>
+
+  <div class="container">
+    <h1>My Tasks</h1>
+    <p class="subtitle">Stay organized. Stay productive 🚀</p>
+
+    <div class="input-section">
+      <input type="text" id="taskInput" placeholder="Add a task..." />
+      <input type="date" id="dueDate" />
+      <button onclick="addTask()">Add</button>
+    </div>
+
+    <div class="filters">
+      <button onclick="filterTasks('all')">All</button>
+      <button onclick="filterTasks('active')">Active</button>
+      <button onclick="filterTasks('completed')">Done</button>
+    </div>
+
+    <ul id="taskList"></ul>
+
+    <div class="footer">0 tasks completed</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
